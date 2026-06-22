@@ -1,0 +1,14 @@
+target/
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
+node_modules/
+dist/
+.metadata/
+*.log
+.DS_Store
+.env
+uploads/*
+!uploads/.gitkeep
